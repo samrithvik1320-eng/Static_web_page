@@ -3,9 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="">
     <title>Chair</title>
-    
+    <style>
+      body{
+        display: flexbox;
+        margin: 0px;
+        padding: 0px;
+      }
+      .container{
+            align-items: center;
+    display: grid;
+    text-align: center;
+    justify-content: space-around;
+    justify-items: center;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 2;
+    width: 100%;
+    gap: 30px;
+      }
+      .content{
+        justify-content: space-around;
+    border-radius: 12px;
+    width: 400px;
+    background-color: antiquewhite;
+    gap: 30px;
+    text-decoration: none;
+      }
+      .content img{
+        width: 300px;
+      }
+      footer{
+        text-align: center;
+      }
+    </style>
   </head>
   <body>
     <div class="chair"></div>
@@ -16,7 +46,7 @@
       Chairs
     </h1>
     <div class="container">
-      <div class="contant1">
+      <div class="content">
         <a href="./chair1.html"
           ><img src="../assets/chair1.webp" alt="chair image"
         /></a>
@@ -24,7 +54,7 @@
         <h3>7,900</h3>
         <a href="./sofabuy.html">Buy Now</a>
       </div>
-      <div class="content2">
+      <div class="content">
         <a href="./chair2.html"
           ><img src="../assets/chairs2.webp" alt="chair img"
         /></a>
@@ -32,7 +62,7 @@
         <h3>17,500</h3>
         <a href="./sofabuy.html">Buy Now</a>
       </div>
-      <div class="content3">
+      <div class="content">
         <a href="./chair3.html"
           ><img
             src="https://www.cooperhewitt.org/wp-content/uploads/2017/12/1971-17-2-a_c.jpg"
@@ -43,7 +73,7 @@
         <a href="./sofabuy.html">Buy Now</a>
       </div>
 
-      <div class="content4">
+      <div class="content">
         <a href="./chair4.html"
           ><img src="../assets/chair4.jpg" alt="chair image"
         /></a>
